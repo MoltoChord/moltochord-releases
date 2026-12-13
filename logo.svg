@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="12 12 84 84" width="512" height="512">
+  <!-- MoltoChord logo: the "M" of five sound bars in its stage light (same drawing as the app icon) -->
+  <defs>
+    <radialGradient id="light" cx="54" cy="50" r="46" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFB020" stop-opacity="0.4"/>
+      <stop offset="1" stop-color="#FFB020" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bar" x1="54" y1="34.4" x2="54" y2="73.6" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFD27A"/>
+      <stop offset="1" stop-color="#FF9E0A"/>
+    </linearGradient>
+  </defs>
+  <rect x="12" y="12" width="84" height="84" fill="#000"/>
+  <rect x="12" y="12" width="84" height="84" fill="url(#light)"/>
+  <g stroke="url(#bar)" stroke-width="7.11" stroke-linecap="round">
+  <line x1="34.4" y1="36.85" x2="34.4" y2="71.15"/>
+  <line x1="44.2" y1="39.79" x2="44.2" y2="55.47"/>
+  <line x1="54.0" y1="50.08" x2="54.0" y2="65.76"/>
+  <line x1="63.8" y1="39.79" x2="63.8" y2="55.47"/>
+  <line x1="73.6" y1="36.85" x2="73.6" y2="71.15"/>
+  </g>
+</svg>
